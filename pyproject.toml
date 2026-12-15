@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fam"
+version = "0.1.0"
+description = "Factor-based asset allocation: diagnostics, metrics and results of the thesis"
+authors = [{name = "Leonardo Taddei"}]
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

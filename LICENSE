@@ -1,0 +1,15 @@
+Copyright (c) 2026 Leonardo Taddei. All rights reserved.
+
+This repository contains code and results from the master's thesis
+"Allocazione dinamica multi-asset: un approccio Black-Litterman fattoriale con view
+walk-forward" (LUISS Guido Carli, 2025/2026).
+
+Permission is granted to read the material, to run it for personal study and to
+cite it, provided that the author and the thesis are credited.
+
+No permission is granted to redistribute, modify or reuse the code, the data or the
+results, in whole or in part, for commercial purposes or within any product,
+service or publication, without the prior written consent of the author.
+
+The material is provided "as is", without warranty of any kind. Nothing in this
+repository constitutes investment advice.

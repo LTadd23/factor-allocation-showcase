@@ -1,0 +1,13 @@
+statistic,value
+Mean Sharpe ratio KR,0.68
+Mean Sharpe ratio TAA,0.483
+Mean Sharpe ratio Bench,0.637
+Share of histories with Sharpe KR above TAA (%),89.333
+Mean Sharpe difference KR minus TAA,0.196
+"Sharpe difference KR minus TAA, 5th percentile",-0.063
+"Sharpe difference KR minus TAA, 95th percentile",0.441
+Share of histories with Sharpe KR above Bench (%),67.667
+Mean Sharpe difference KR minus Bench,0.043
+"Sharpe difference KR minus Bench, 5th percentile",-0.085
+"Sharpe difference KR minus Bench, 95th percentile",0.167
+Share of histories with positive KR information ratio (%),80.0
