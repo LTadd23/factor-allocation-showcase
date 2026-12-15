@@ -34,7 +34,7 @@ Daily total returns in USD from 2007, nine risky asset classes plus cash:
 | US aggregate bonds | 62% US Treasury, 38% US Corporate index | Bloomberg |
 | US high yield | US Corporate High Yield index | Bloomberg |
 | US inflation-linked bonds | iShares TIPS Bond ETF, with distributions | Refinitiv, Yahoo Finance |
-| Gold | SPDR Gold Trust | Exchange closing prices |
+| Gold | SPDR Gold Trust | Refinitiv |
 | Commodities | iPath Bloomberg Commodity ETN | Refinitiv |
 | Cash | 3-month T-bill | FRED |
 
